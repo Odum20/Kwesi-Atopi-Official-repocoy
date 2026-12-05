@@ -1,0 +1,43 @@
+{
+  "version": "1.0",
+  "generator": "repocoy",
+  "originRepoName": "Kwesi-Atopi--Official",
+  "sourceRepoId": "1390197578",
+  "sourceRepoFullName": "Odum20/Kwesi-Atopi--Official",
+  "boundaryCounts": {
+    "sourceFilesProtected": 49,
+    "includedFilesCount": 6,
+    "failedFilesCount": 0
+  },
+  "excludedSourceFilesCount": 49,
+  "publicRepoName": "Kwesi-Atopi-Official-repocoy",
+  "publicRepoFullName": "Odum20/Kwesi-Atopi-Official-repocoy",
+  "publishedAt": "2026-12-05",
+  "headline": "Kwesi Atopi Official",
+  "description": "Minimalist, production-grade software engineer portfolio & digital workspace featuring live interactive case studies, dynamic project management, and direct multi-channel communication.",
+  "summary": "Minimalist, production-grade software engineer portfolio & digital workspace featuring live interactive case studies, dynamic project management, and direct multi-channel communication.",
+  "license": "All-Rights-Reserved",
+  "primaryLanguage": "TypeScript",
+  "includedFiles": [
+    "README.md",
+    "LICENSE",
+    "public/assets/images/project_environmental_intelligence_1790444085656.jpg",
+    "public/assets/images/project_nebuladb_1790443110126.jpg",
+    ".repocoy/showcase-preview.webp",
+    ".repocoy/manifest.json"
+  ],
+  "coverImageUrl": "https://raw.githubusercontent.com/Odum20/Kwesi-Atopi-Official-repocoy/HEAD/.repocoy/showcase-preview.webp",
+  "previewImageSource": "manual",
+  "liveDemoUrl": "https://odum.dev",
+  "selectedAssetIds": [
+    "asset_1390197578_0_README_md",
+    "asset_1390197578_8_project_nebuladb_1790443110126_jpg",
+    "asset_1390197578_6_project_environmental_intelligence_1790444085656_jpg"
+  ],
+  "assetOverrides": {},
+  "assetReplacements": {},
+  "customFolders": [],
+  "customAssets": [],
+  "quarantineOverrideUnlocked": false,
+  "overriddenAssetIds": []
+}
